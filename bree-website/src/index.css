@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Serif+KR:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Noto Serif KR", serif;
+  
+  --color-primary: #e8874a;
+  --color-secondary: #FFF5E6;
+  --color-accent: #FDDAB0;
+  --color-text-main: #5C3D2E;
+  --color-bg-light: #FFFAF4;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-light text-text-main font-sans;
+  }
+}
+
+.paw-pattern {
+  background-image: radial-gradient(#e8874a 0.5px, transparent 0.5px);
+  background-size: 20px 20px;
+  opacity: 0.1;
+}
+
+.mask-oval {
+  clip-path: ellipse(50% 50% at 50% 50%);
+}
